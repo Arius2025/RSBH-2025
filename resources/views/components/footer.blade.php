@@ -56,9 +56,11 @@
       {{-- Kolom 4: Survei QR --}}
       <div class="col-lg-3 col-md-6 text-center text-md-start">
         <h5 class="fw-bold text-white mb-4 border-bottom border-success pb-2 d-inline-block">Survei Layanan</h5>
-        <div class="bg-white p-2 d-inline-block rounded-3 shadow border mb-2">
-            <img src="images/qr.png" 
-                 alt="QR Survei" style="width: 100px; height: 100px;">
+        <div>
+          <div class="bg-white p-2 d-inline-block rounded-3 shadow border mb-2">
+              <img src="images/qr.png" 
+                   alt="QR Survei" style="width: 100px; height: 100px;">
+          </div>
         </div>
         <p class="text-white-50 small">Scan QR untuk memberikan saran atau kritik Anda.</p>
       </div>
