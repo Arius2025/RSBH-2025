@@ -51,7 +51,7 @@
         ['icon' => 'person-badge-fill', 'title' => 'Profil PPID', 'desc' => 'Struktur, Visi, Misi & Maklumat', 'link' => route('profil-ppid'), 'type' => 'normal'],
         ['icon' => 'info-circle-fill', 'title' => 'Informasi Publik', 'desc' => 'Ringkasan Program & Kebijakan', 'link' => route('informasi-publik'), 'type' => 'normal'],
         ['icon' => 'exclamation-triangle-fill', 'title' => 'Komplain & Pengaduan', 'desc' => 'Layanan Pengaduan Publik', 'link' => route('komplain'), 'type' => 'normal'],
-        ['icon' => 'whatsapp', 'title' => 'Tanya Jawab', 'desc' => 'Konsultasi Informasi via WhatsApp', 'link' => 'https://wa.me/6285330115991', 'type' => 'normal'],
+        ['icon' => 'whatsapp', 'title' => 'Tanya Jawab', 'desc' => 'Konsultasi Informasi via WhatsApp', 'link' => 'https://wa.me/628135777500', 'type' => 'normal'],
         ['icon' => 'clipboard-check-fill', 'title' => 'Survei Kepuasan', 'desc' => 'Survei Layanan Online', 'link' => route('survei'), 'type' => 'normal'],
         ['icon' => 'phone-fill', 'title' => 'Pendaftaran BPJS', 'desc' => 'Via Mobile JKN App', 'link' => 'https://play.google.com/store/apps/details?id=app.bpjs.mobile', 'type' => 'jkn'],
         ['icon' => 'hospital-fill', 'title' => 'Pendaftaran Online', 'desc' => 'Via Aplikasi DKT Jember', 'link' => 'https://dkt-jember.promedika.id/pelayanan/pasien', 'type' => 'normal'],
