@@ -262,11 +262,11 @@
 <div>
 <span class="inline-block px-3 py-1 bg-secondary-container text-on-secondary-container font-label-caps rounded mb-4">LAYANAN UNGGULAN SIGAP</span>
 <h2 class="font-headline-xl text-headline-lg mb-6 text-primary">Malas Antri Obat?</h2>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
                             Kami memahami waktu Anda berharga. Melalui inovasi SITERBAT, RS Baladhika Husada menghadirkan kemudahan pengambilan obat bagi pasien prioritas. Obat akan diantar langsung ke depan pintu rumah Anda dengan pengawasan apoteker profesional.
                         </p>
 </div>
-<ul class="space-y-4 font-label-caps text-primary m-0 p-0" style="list-style: none;">
+<ul class="space-y-4 font-label-caps text-primary mb-0 p-0" style="list-style: none;">
 <li class="flex items-center gap-3">
 <span class="material-symbols-outlined text-secondary">check_circle</span> 01. KHUSUS GERIATRI &amp; PURNAWIRAWAN
                         </li>
@@ -302,18 +302,18 @@
 </button>
 <button class="nav-item group flex flex-col items-start gap-1 cursor-pointer transition-all bg-transparent border-0" onclick="scrollToSlide(1)" id="btn-slide-1">
 <span class="font-label-caps text-xs text-surface-variant group-hover:text-gold-light transition-colors">02. RAWAT INAP</span>
-<span class="text-white font-bold tracking-tight" id="text-slide-1">KAMAR VIP</span>
-<div class="gallery-active-line bg-transparent h-1 w-0 mt-1 transition-all" id="line-slide-1"></div>
+<span class="text-white font-bold tracking-tight" id="text-slide-1" style="color: #F1E4B3;">KAMAR VIP</span>
+<div class="gallery-active-line bg-gold-light h-1 w-0 mt-1 transition-all" id="line-slide-1"></div>
 </button>
 <button class="nav-item group flex flex-col items-start gap-1 cursor-pointer transition-all bg-transparent border-0" onclick="scrollToSlide(2)" id="btn-slide-2">
 <span class="font-label-caps text-xs text-surface-variant group-hover:text-gold-light transition-colors">03. DIAGNOSTIK</span>
-<span class="text-white font-bold tracking-tight" id="text-slide-2">LABORATORIUM</span>
-<div class="gallery-active-line bg-transparent h-1 w-0 mt-1 transition-all" id="line-slide-2"></div>
+<span class="text-white font-bold tracking-tight" id="text-slide-2" style="color: #F1E4B3;">LABORATORIUM</span>
+<div class="gallery-active-line bg-gold-light h-1 w-0 mt-1 transition-all" id="line-slide-2"></div>
 </button>
 <button class="nav-item group flex flex-col items-start gap-1 cursor-pointer transition-all bg-transparent border-0" onclick="scrollToSlide(3)" id="btn-slide-3">
 <span class="font-label-caps text-xs text-surface-variant group-hover:text-gold-light transition-colors">04. PELAYANAN</span>
-<span class="text-white font-bold tracking-tight" id="text-slide-3">POLIKLINIK</span>
-<div class="gallery-active-line bg-transparent h-1 w-0 mt-1 transition-all" id="line-slide-3"></div>
+<span class="text-white font-bold tracking-tight" id="text-slide-3" style="color: #F1E4B3;">POLIKLINIK</span>
+<div class="gallery-active-line bg-gold-light h-1 w-0 mt-1 transition-all" id="line-slide-3"></div>
 </button>
 </div>
 </div>
@@ -433,7 +433,7 @@
 <div class="lg:col-span-5 order-1 text-center">
 <div class="relative inline-block mb-6 md:mb-8">
 <div class="absolute -top-4 -left-4 w-16 md:w-24 h-16 md:h-24 border-t-4 border-l-4 border-gold-light"></div>
-<img alt="Letkol CKM dr. Zaltonys Tolombot, Sp.M" class="relative z-10 w-full max-w-[250px] md:max-w-sm mx-auto rounded-lg shadow-2xl filter brightness-110" src="{{ asset('images/Karumkit (2).png') }}"/>
+<img alt="Letkol CKM dr. Zaltonys Tolombot, Sp.M" class="relative z-10 w-full max-w-[250px] md:max-w-sm mx-auto rounded-lg shadow-2xl filter brightness-110" src="{{ asset('images/karumkit_update2.png') }}"/>
 <div class="absolute -bottom-4 -right-4 w-16 md:w-24 h-16 md:h-24 border-b-4 border-r-4 border-gold-light"></div>
 </div>
 <div class="mt-2 md:mt-4">
@@ -565,8 +565,8 @@
 <!-- Mitra Asuransi -->
 <section class="py-8 md:py-10 bg-white border-y border-outline-variant/30">
     <div class="max-w-container-max mx-auto px-gutter text-center">
-        <p class="font-label-caps text-on-surface-variant mb-6 md:mb-8 tracking-widest text-xs md:text-sm">MELAYANI PASIEN DARI BERBAGAI MITRA KESEHATAN</p>
-        <div class="flex flex-wrap justify-center items-center gap-x-6 gap-y-4 md:gap-x-12 md:gap-y-6 opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+        <p class="font-label-caps text-on-surface-variant mb-8 md:mb-8 tracking-widest text-xs md:text-sm">MELAYANI PASIEN DARI BERBAGAI MITRA KESEHATAN</p>
+        <div class="mt-6 md:mt-8 flex flex-wrap justify-center items-center gap-x-6 gap-y-4 md:gap-x-12 md:gap-y-6 opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-300">
             <h3 class="font-bold text-lg md:text-2xl text-secondary m-0 flex items-center gap-1 md:gap-2">
                 <span class="material-symbols-outlined text-xl md:text-3xl">health_and_safety</span> BPJS Kesehatan
             </h3>
@@ -928,11 +928,14 @@ function updateNavStyles() {
     for (let i = 0; i < totalSlides; i++) {
         const textEl = document.getElementById('text-slide-' + i);
         const lineEl = document.getElementById('line-slide-' + i);
+        const btnEl = document.getElementById('btn-slide-' + i);
         if (i === currentSlide) {
+            btnEl?.classList.add('active');
             textEl.style.color = '#F1E4B3'; // gold-light
             lineEl.style.width = '100%';
             lineEl.style.backgroundColor = '#F1E4B3';
         } else {
+            btnEl?.classList.remove('active');
             textEl.style.color = '#ffffff';
             lineEl.style.width = '0';
             lineEl.style.backgroundColor = 'transparent';

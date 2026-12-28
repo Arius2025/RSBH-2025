@@ -15,6 +15,7 @@
     .btn-kirim:hover:not(:disabled) { transform: translateY(-4px); box-shadow: 0 15px 30px rgba(25, 135, 84, 0.3); }
     .form-control { border-radius: 14px; padding: 14px 16px; border: 2px solid #e2e8f0; background-color: #f8fafc; transition: all 0.3s ease; font-weight: 500; }
     .form-control:focus { background-color: #ffffff; border-color: #198754; box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.1); }
+    .form-control::placeholder {color: #b2bbcaff; opacity: 1;}
     @media (max-width: 768px) { .map-container { min-height: 400px !important; } }
 
     /* Pulse Animation */

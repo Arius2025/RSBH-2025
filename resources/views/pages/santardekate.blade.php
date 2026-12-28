@@ -58,6 +58,9 @@
         50% { transform: translateY(-10px); }
         100% { transform: translateY(0px); }
     }
+    .form-control::placeholder {
+        color: #b2bbcaff; opacity: 1;
+    }
 </style>
 
 <div class="premium-form-container">
