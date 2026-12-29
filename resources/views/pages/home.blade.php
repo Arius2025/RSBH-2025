@@ -433,7 +433,7 @@
 <div class="lg:col-span-5 order-1 text-center">
 <div class="relative inline-block mb-6 md:mb-8">
 <div class="absolute -top-4 -left-4 w-16 md:w-24 h-16 md:h-24 border-t-4 border-l-4 border-gold-light"></div>
-<img alt="Letkol CKM dr. Zaltonys Tolombot, Sp.M" class="relative z-10 w-full max-w-[250px] md:max-w-sm mx-auto rounded-lg shadow-2xl filter brightness-110" src="{{ asset('images/karumkit_update2.png') }}"/>
+<img alt="Letkol CKM dr. Zaltonys Tolombot, Sp.M" class="relative z-10 w-full max-w-[250px] md:max-w-sm mx-auto rounded-lg shadow-2xl filter brightness-110" src="{{ asset('images/Karumkit_update2.png') }}"/>
 <div class="absolute -bottom-4 -right-4 w-16 md:w-24 h-16 md:h-24 border-b-4 border-r-4 border-gold-light"></div>
 </div>
 <div class="mt-2 md:mt-4">
